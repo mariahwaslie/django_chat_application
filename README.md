@@ -23,7 +23,6 @@ The main project package is `pro1`, with separate apps for accounts and chat.
 ├── README.md
 ├── requirements.txt
 ├── manage.py
-├── db.sqlite3
 ├── account/
 │   ├── forms.py
 │   ├── urls.py
@@ -195,7 +194,7 @@ ws://<host>/ws/chat/<room_name>/
 
 ## Notes
 
-- The local database file `db.sqlite3` is included in the project directory.
+- The local SQLite database (`db.sqlite3`) is not committed; `python manage.py migrate` creates it.
 - Static CSS files live in `django_chat_application/static/css/`.
 - The app uses Bootstrap 5 from a CDN and `django-bootstrap5` template tags for forms.
 - The project is configured with `DEBUG = True` and an in-code secret key, so it is intended for local development only unless production settings are added.
